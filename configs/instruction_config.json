@@ -1,0 +1,32 @@
+{
+  "NLI": [
+    {"instruction_type": "zero-shot", "instruction": "What is the logical relationship between the \"sentence 1\" and the \"sentence 2\"? Choose one from the option.\n"}
+  ],
+  "QQP": [
+    {"instruction_type": "zero-shot", "instruction": "Whether the \"first sentence\" and the \"second sentence\" have the same meaning? Choose one from the option.\n"}
+  ],
+  "SC": [
+    {"instruction_type": "zero-shot", "instruction": "What is the sentiment of the following paragraph? Choose one from the option.\n"}
+  ],
+  "TC": [
+    {"instruction_type": "zero-shot", "instruction": "What is the topic of the following paragraph? Choose one from the option.\n"}
+  ],
+  "BoolQA":[
+    {"instruction_type": "zero-shot", "instruction": "According to the following passage, is the question true or false? Choose one from the option.\n"}
+  ],
+  "MultiRC":[
+    {"instruction_type": "zero-shot", "instruction": "According to the following passage and question, is the candidate answer true or false? Choose one from the option.\n"}
+  ],
+  "WiC":[
+    {"instruction_type": "zero-shot", "instruction": "Given a word and two sentences, whether the word is used with the same sense in both sentence? Choose one from the option.\n"}
+  ],
+  "MetaMathQA":[
+    {"instruction_type": "zero-shot", "instruction": "Below is an instruction that describes a task. Solve the following math problem and provide the complete solution step by step.\n### Instruction:\n"}
+  ],
+  "gsm8k": [
+    {"instruction_type": "zero-shot", "instruction": "Solve the following Grade School Math problem. Provide the numerical answer to the question posed.\n"}
+  ],
+  "MATH": [
+    {"instruction_type": "zero-shot", "instruction": "Solve the following math problem step by step and provide the final boxed answer.\n"}
+  ]
+}
